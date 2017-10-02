@@ -1,1 +1,0 @@
-min kode er elendig
