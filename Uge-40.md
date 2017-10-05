@@ -17,9 +17,9 @@
 
 **Agenda - Fredag:**
 
-* Arbejde med ide og vision næste gang og udarbejde kontrakt med vejleder
-* Gennemgang af koden og spørgsmål i forhold til GitHub.
-* Brainstorm af plot.
+* Udarbejde kontrakt med vejleder
+* Gennemgang af GitHub standard.
+* Vejledermøde & vejlederkontrakt kl. 12 - MMMI
 * Formulering af visionsdokument.
 * Projektkoordinering og opdeling af delmål med deadlines.
 * Planlæg uge 41.
