@@ -21,13 +21,13 @@
 * Gennemgang af GitHub standard.
 * Vejledermøde & vejlederkontrakt kl. 12 - MMMI
 * Formulering af visionsdokument.
-_- Overordnet beskrivelse af spildesignet_
-_- Beskriv spillets formål, og skriv hvilke ting, spillere kan
-gøre og hvordan spillet vindes og dermed afsluttes._
-_- Et grafisk layout (begræns kompleksiteten – nok ikke
+- Overordnet beskrivelse af spildesignet
+- Beskriv spillets formål, og skriv hvilke ting, spillere kan
+gøre og hvordan spillet vindes og dermed afsluttes.
+- Et grafisk layout (begræns kompleksiteten – nok ikke
 over 12 rum), hvor I opstiller rummene i forhold til
 hinanden og placerer objekter (eksempelvis
-mennesker, monstre, ting) i rummene._
+mennesker, monstre, ting) i rummene.
 * Projektkoordinering og opdeling af delmål med deadlines.
 * Planlæg uge 41.
 
