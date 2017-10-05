@@ -15,7 +15,7 @@
 * **Frederik:** Opretter et startende rapport dokument.
 * **Frederik:** Opsætter kalender til gruppemøder / oplysning om fravær.
 
-**Dagsorden:**
+**Agenda - Fredag:**
 
 * Arbejde med ide og vision næste gang og udarbejde kontrakt med vejleder
 * Gennemgang af koden og spørgsmål i forhold til GitHub.
