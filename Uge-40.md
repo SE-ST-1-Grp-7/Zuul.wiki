@@ -21,6 +21,13 @@
 * Gennemgang af GitHub standard.
 * Vejledermøde & vejlederkontrakt kl. 12 - MMMI
 * Formulering af visionsdokument.
+_- Overordnet beskrivelse af spildesignet_
+_- Beskriv spillets formål, og skriv hvilke ting, spillere kan_
+_gøre og hvordan spillet vindes og dermed afsluttes._
+_- Et grafisk layout (begræns kompleksiteten – nok ikke_
+_over 12 rum), hvor I opstiller rummene i forhold til_
+_hinanden og placerer objekter (eksempelvis_
+_mennesker, monstre, ting) i rummene._
 * Projektkoordinering og opdeling af delmål med deadlines.
 * Planlæg uge 41.
 
@@ -28,7 +35,5 @@
 
 * Gennemgang af basis koden for World of Zuul.
 * Vi har fundet på et plot.
-* Vi har lavet et visionsdokument.
-* Vi har kontaktet vejlederen.
 * Vi har lagt planer for mandag i uge 40.
 * Alle var tilstede.
