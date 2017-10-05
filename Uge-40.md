@@ -1,0 +1,35 @@
+# Fredag
+
+**Lokation: Grupperum, SDU.**
+
+**Forberedelse:**
+
+**Alle**
+* Udvid hver af jeres ideer til at have lidt flere detaljer og hvordan de ville opfylde opgave krav hvis vi gik med den idé.
+* Agenda til vejleder. (Skal være klar senest 48 timer inden mødet 6. okt.)
+
+* **Rasmus**: Laver kommentarspor på basis-kode.
+* **Niclas**: Tager første-kontakt til vejleder.
+* **Niclas**: Booke lokale til møde og evt. til gruppearbejde resten af dagen.
+* **Magnus og Niclas**:Lave en standard procedure til github som kan fremlægges så alle har overblik over hvad standarden er.
+* **Jonas**:  UML-Diagrammer.
+* **Frederik:** Opretter et startende rapport dokument.
+* **Frederik:** Opsætter kalender til gruppemøder / oplysning om fravær.
+
+**Dagsorden:**
+
+* Arbejde med ide og vision næste gang og udarbejde kontrakt med vejleder
+* Gennemgang af koden og spørgsmål i forhold til GitHub.
+* Brainstorm af plot.
+* Formulering af visionsdokument.
+* Projektkoordinering og opdeling af delmål med deadlines.
+* Planlæg uge 41.
+
+**Resume - Vejledermøde:**
+
+* Gennemgang af basis koden for World of Zuul.
+* Vi har fundet på et plot.
+* Vi har lavet et visionsdokument.
+* Vi har kontaktet vejlederen.
+* Vi har lagt planer for mandag i uge 40.
+* Alle var tilstede.
