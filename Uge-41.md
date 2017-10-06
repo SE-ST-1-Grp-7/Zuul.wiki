@@ -1,4 +1,4 @@
-# Fredag
+# Mandag
 
 **Lokation: Grupperum, SDU.**
 
