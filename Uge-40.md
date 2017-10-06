@@ -20,6 +20,7 @@
 * Udarbejde kontrakt med vejleder
 * Gennemgang af GitHub standard.
 * Vejledermøde & vejlederkontrakt kl. 12 - MMMI
+* Valg af spil
 * Formulering af visionsdokument.
 - Overordnet beskrivelse af spildesignet
 - Beskriv spillets formål, og skriv hvilke ting, spillere kan
