@@ -34,6 +34,14 @@ mennesker, monstre, ting) i rummene.
 
 **Resume - Vejledermøde:**
 
+* Læg vægten på opgavens krav.
+* Lav UML, Use Cases & modeller.
+* Lav rapporten undervejs - specielt teoriafsnit.
+* Sørg for at kunne forklare det vi har lavet i vores kode.
+* Sørg for arbejdsfordeling, og det skal dokumenteres.
+* Sørg for at definere hvem der har lavet hvad - tag credits.
+* Lav det som et bilag.
+
 * Gennemgang af basis koden for World of Zuul.
 * Vi har fundet på et plot.
 * Vi har lagt planer for mandag i uge 40.
