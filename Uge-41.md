@@ -28,7 +28,7 @@
 
 # Torsdag
 
-**Forberedelse:**
+**Forberedelse til vejledermøde:**
 
 * **Alle** 
 * **Alle** 
@@ -52,15 +52,14 @@
 
 **Forberedelse:**
 
-* **Alle** Udvid hver af jeres ideer til at have lidt flere detaljer og hvordan de ville opfylde opgave krav hvis vi gik med den idé.
-* **Alle** Agenda til vejleder. (Skal være klar senest 48 timer inden mødet 6. okt.)
+* **Alle** 
+* **Alle** 
 
-* **Niclas**: Tager første-kontakt til vejleder.
-* **Niclas**: Booke lokale til møde og evt. til gruppearbejde resten af dagen.
-* **Magnus og Niclas**:Lave en standard procedure til github som kan fremlægges så alle har overblik over hvad standarden er.
-* **Jonas**:  UML-Diagrammer.
-* **Frederik:** Opretter et startende rapport dokument.
-* **Frederik:** Opsætter kalender til gruppemøder / oplysning om fravær.
 
+* **Niclas & Robin**: Få tjekket og arbejdet lidt med personClass, og få printet kontrakt til underskrift  
+* **Jonas & Frederik**: Få tjekket og arbejdet med inventory. 
+* **Magnus, Rasmus & Søren**: Forstå gameClass og arbejd med denne
+
+* **Frederik:** Opret grundskitse af LaTeX.
 
 
