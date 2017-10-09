@@ -18,7 +18,10 @@
 
 * Agenda til vejledermøde.
 * 
-
+**Holddeling:**
+*Søren, Rasmus & Magnus
+*Robin & Niclas
+*Frederik & Jonas
 
 # Torsdag
 
