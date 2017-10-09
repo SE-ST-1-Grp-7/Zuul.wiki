@@ -42,7 +42,7 @@
 * Status på gruppearbejde
 * UML
 * Visionsdokument
-* 
+* Bevægelse i rummet vs. mellem rummene
 
 
 **Resume - Vejledermøde:**
