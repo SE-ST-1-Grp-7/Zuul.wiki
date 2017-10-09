@@ -18,7 +18,7 @@
 
 * Agenda til vejledermøde.
 * 
-** Holddeling:**
+**Holddeling:**
 * Søren, Rasmus & Magnus
 * Robin & Niclas
 * Frederik & Jonas
