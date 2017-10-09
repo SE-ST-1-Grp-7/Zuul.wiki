@@ -22,9 +22,9 @@
 
 
 **Holddeling:**
-* Søren, Rasmus & Magnus
-* Robin & Niclas
-* Frederik & Jonas
+* Søren, Rasmus & Magnus - _Game class_ 
+* Robin & Niclas- _Personer_
+* Frederik & Jonas - _Inventory_
 
 # Torsdag
 
