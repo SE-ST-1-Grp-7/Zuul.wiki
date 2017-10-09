@@ -13,6 +13,7 @@
 * Snakket 2D & visionsdokument igennem.
 * Indeling i grupper 3 + 2 + 2
 * Use Case diagram snakket igennem
+* Valgt ide.
 
 **Resume:**
 
