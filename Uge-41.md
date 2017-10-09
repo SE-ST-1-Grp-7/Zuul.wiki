@@ -4,13 +4,15 @@
 
 **Forberedelse:**
 
-* **Alle** Udvid hver af jeres ideer til at have lidt flere detaljer og hvordan de ville opfylde opgave krav hvis vi gik med den idé.
+* **Rasmus** Udvid hver af jeres ideer til at have lidt flere detaljer og hvordan de ville opfylde opgave krav hvis vi gik med den idé.
 * **Alle** Agenda til vejleder. (Skal være klar senest 48 timer inden mødet 6. okt.)
 
 **Dagsorden:**
 
 * Agenda til vejledermøde.
-* 
+* Snakket 2D & visionsdokument igennem.
+* Indeling i grupper 3 + 2 + 2
+* Use Case diagram snakket igennem
 
 **Resume:**
 
