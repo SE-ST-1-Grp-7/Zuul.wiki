@@ -17,7 +17,10 @@
 **Resume:**
 
 * Agenda til vejledermøde.
-* 
+* Holddeling
+* Snak om hvordan spillet skal virke (udseende, bevægelse)
+
+
 **Holddeling:**
 * Søren, Rasmus & Magnus
 * Robin & Niclas
