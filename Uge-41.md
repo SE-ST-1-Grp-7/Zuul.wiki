@@ -52,9 +52,6 @@
 
 **Forberedelse:**
 
-* **Alle** 
-* **Alle** 
-
 
 * **Niclas & Robin**: Få tjekket og arbejdet lidt med personClass, og få printet kontrakt til underskrift  
 * **Jonas & Frederik**: Få tjekket og arbejdet med inventory. 
