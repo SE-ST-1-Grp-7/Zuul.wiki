@@ -30,21 +30,22 @@
 
 **Forberedelse til vejledermøde:**
 
-* **Alle** 
-* **Alle** 
+* **Grupperne:** Forklaring af arbejdet
+
 * **Magnus**: Smider eksempel på rapport ud i nyt rapportdokument med 
 
 
-**Resume - Vejledermøde:**
 
 **Agenda:**
 
+* Grupperinger
+* Status på gruppearbejde
+* UML
+* Visionsdokument
 * 
-*
-*
-*
-*
 
+
+**Resume - Vejledermøde:**
 
 # Fredag
 
