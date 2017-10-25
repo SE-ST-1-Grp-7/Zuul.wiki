@@ -18,6 +18,7 @@ generel Item class eller specifikke items (f.eks. caffe.class eller adderall.cla
 
 **Forberedelse:**
 - Læs kode igennem
+
 **Dagsorden:**
 - Gennemgang af kode fra diverse delgrupper
   - Eventuelle tilføjelser eller rettelser
