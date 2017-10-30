@@ -8,6 +8,10 @@
 
 **Resume:**
 
+# Torsdag
+
+**Dagsorden:**
+
 # Fredag
 
 **Lokation:**
