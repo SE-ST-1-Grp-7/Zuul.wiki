@@ -1,0 +1,1 @@
+Denne uge har vi en milestone med at skulle nå at få lavet det basale struktur af GUI'en inden ugen er omme.
